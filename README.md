@@ -46,3 +46,6 @@ User login/cache data in `~/.workbuddy-ai` is left untouched.
 
 - This package does not include any user credentials, login sessions, or cache data.
 - Share or use this only if WorkBuddy/Tencent's license allows redistribution in your jurisdiction/use case.
+
+Adding a resource that may be helpful:
+https://example.com/resource
